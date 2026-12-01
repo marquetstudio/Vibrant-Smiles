@@ -24,7 +24,7 @@
                 extend: {
                     colors: {
                         brand: {
-                            teal: '#008767',
+                            teal: '#57A1A5',
                             navy: '#0B1C38',
                             light: '#F8FAFC'
                         }
@@ -43,7 +43,7 @@
     <header class="w-full bg-white shadow-sm sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <a href="index.html" class="flex items-center">
-                <img src="Vibrant Smiles logo.png" alt="Vibrant Smiles Dental Clinic"
+                <img src="Vibrant Smiles logo.jpg" alt="Vibrant Smiles Dental Clinic"
                     class="h-12 w-auto object-contain">
             </a>
             <nav class="hidden md:flex space-x-8 items-center">
@@ -51,10 +51,13 @@
                 <a href="services.html" class="text-brand-navy hover:text-brand-teal transition-colors">Services</a>
                 <a href="about.html" class="text-brand-teal font-semibold transition-colors">About Us</a>
                 <a href="articles.html" class="text-brand-navy hover:text-brand-teal transition-colors">Articles</a>
-                <a href="contact.html" class="text-brand-navy hover:text-brand-teal transition-colors">Contact</a>
+                <div class="hidden md:flex items-center gap-4">
+                <div class="flex items-center shrink-0">
+                    <img src="invisalign-provider.png" alt="Invisalign Provider" class="h-11 lg:h-12 w-auto object-contain">
+                </div>
             </nav>
             <a href="contact.html"
-                class="hidden md:inline-flex bg-brand-teal text-white px-6 py-2.5 rounded-full font-medium hover:bg-teal-700 transition-colors flex items-center">
+                class="hidden md:inline-flex bg-brand-teal text-white px-6 py-2.5 rounded-full font-medium hover:bg-[#45888c] transition-colors flex items-center">
                 Book Appointment
                 <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -62,6 +65,7 @@
                     </path>
                 </svg>
             </a>
+            </div>
 
             <!-- Mobile Hamburger Button -->
             <button id="mobile-menu-btn"
@@ -92,9 +96,7 @@
                 <a href="articles.html"
                     class="text-brand-navy hover:text-brand-teal font-medium text-lg py-1 border-b border-gray-100 transition-colors">Articles</a>
                 <a href="contact.html"
-                    class="text-brand-navy hover:text-brand-teal font-medium text-lg py-1 border-b border-gray-100 transition-colors">Contact</a>
-                <a href="contact.html"
-                    class="inline-flex items-center justify-center bg-brand-teal text-white py-3 rounded-full font-semibold hover:bg-teal-700 transition-colors shadow-md mt-2">
+                    class="inline-flex items-center justify-center bg-brand-teal text-white py-3 rounded-full font-semibold hover:bg-[#45888c] transition-colors shadow-md mt-2">
                     Book Appointment
                     <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -102,6 +104,11 @@
                         </path>
                     </svg>
                 </a>
+            <div class="pt-3 flex justify-center">
+                    <div class="inline-flex items-center">
+                        <img src="invisalign-provider.png" alt="Invisalign Provider" class="h-10 w-auto object-contain">
+                    </div>
+                </div>
             </nav>
         </div>
     </header>
@@ -109,14 +116,9 @@
     <main class="min-h-screen">
         <!-- Hero Title Section -->
         <div class="text-center pt-16 pb-12 px-6 reveal is-visible">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-brand-navy mb-4 tracking-tight">About Vibrant Smiles
+            <h1 class="text-4xl md:text-5xl font-extrabold text-brand-navy mb-4 tracking-tight">About our Doctors
             </h1>
-            <p class="text-gray-600 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
-                Specialised Dentistry with<br>
-                Personalised Care
-            </p>
-            </p>
-            <p class="text-gray-500 max-w-xl mx-auto text-sm sm:text-base mt-2">
+            <p class="text-gray-500 max-w-xl mx-auto text-base md:text-lg">
                 Discover the expertise and philosophy behind our clinic.
             </p>
         </div>
@@ -129,7 +131,7 @@
                 <div class="lg:col-span-5 relative reveal delay-100">
                     <div
                         class="bg-white/80 p-3 sm:p-4 rounded-[36px] border border-gray-100 shadow-sm relative smooth-card">
-                        <div class="overflow-hidden rounded-[28px] aspect-square bg-slate-100">
+                        <div class="overflow-hidden rounded-[28px] aspect-[3/4] bg-slate-100">
                             <img src="Dr. Priya.jpg" alt="Dr. Karthiyayini Priya - Lead Specialist" fetchpriority="high"
                                 class="w-full h-full object-cover object-top">
                         </div>
@@ -249,8 +251,82 @@
 
                     <!-- Book Consultation Button -->
                     <a href="contact.html"
-                        class="inline-flex items-center bg-brand-teal text-white px-8 py-3.5 rounded-full font-semibold hover:bg-teal-700 transition-colors shadow-md text-sm sm:text-base">
+                        class="inline-flex items-center bg-brand-teal text-white px-8 py-3.5 rounded-full font-semibold hover:bg-[#45888c] transition-colors shadow-md text-sm sm:text-base">
                         Book Consultation with Dr. Priya
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Dr. Ajay Jagannath Section -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start mt-20 pt-20 border-t border-gray-200/80">
+
+                <!-- Left Image with 23 Years Badge -->
+                <div class="lg:col-span-5 relative reveal delay-100">
+                    <div
+                        class="bg-white/80 p-3 sm:p-4 rounded-[36px] border border-gray-100 shadow-sm relative smooth-card">
+                        <div class="overflow-hidden rounded-[28px] aspect-[3/4] bg-slate-100">
+                            <img src="Dr. Ajay.jpg" alt="Dr. Ajay Jagannath - Implantologist & Endodontist" loading="lazy"
+                                class="w-full h-full object-cover object-top">
+                        </div>
+                    </div>
+
+                    <!-- Overlapping 23 Years of Experience Badge -->
+                    <div
+                        class="absolute -bottom-5 right-4 sm:-right-4 bg-white rounded-2xl shadow-xl px-5 py-3.5 flex items-center gap-3.5 border border-gray-100/80 z-20 smooth-card">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-teal text-white flex items-center justify-center font-bold text-xl shadow-inner shrink-0">
+                            23
+                        </div>
+                        <div class="text-xs sm:text-sm font-bold text-brand-navy leading-tight">
+                            Years of<br>Experience
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Doctor Details -->
+                <div class="lg:col-span-7 reveal delay-200">
+                    <span class="text-brand-teal text-xs sm:text-sm font-bold tracking-widest uppercase block mb-1">IMPLANTOLOGIST
+                        &amp; ENDODONTIST</span>
+                    <h2
+                        class="text-3xl sm:text-4xl md:text-[42px] font-extrabold text-brand-navy mb-2 tracking-tight leading-tight">
+                        Dr. Ajay Jagannath</h2>
+                    <p class="text-brand-teal font-semibold text-base sm:text-lg mb-6">BDS, M.R. Ambedkar Dental College, Bangalore</p>
+
+                    <div class="bg-[#f4f9f7] border border-gray-100 rounded-2xl p-6 mb-6">
+                        <h3 class="text-sm font-bold text-brand-navy uppercase tracking-wider mb-3">Qualifications &amp; Advanced Training</h3>
+                        <ul class="space-y-2.5 text-gray-700 text-sm sm:text-base">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-brand-teal font-bold mt-0.5">•</span>
+                                <span>P.G. Certificate in Implant Dentistry from Rajiv Gandhi University of Health Sciences</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-brand-teal font-bold mt-0.5">•</span>
+                                <span>P.G. Diploma in Clinical Nutrition and Dietetics</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-brand-teal font-bold mt-0.5">•</span>
+                                <span>Advanced Endodontics Training from University of Florida, Gainesville, U.S.A</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-brand-teal font-bold mt-0.5">•</span>
+                                <span>Fundamentals in Oral Implantology from University of Buffalo, U.S.A</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <p class="text-gray-600 text-base leading-relaxed mb-8">
+                        Dr. Ajay is passionate about providing the highest care and quality of treatment. With over 23 years of dentistry experience, he has been a part of several oral health screening and treatment camps. He is committed to continuously update his skills with the latest advancements in dentistry, and regularly participates in various dental education programs.
+                    </p>
+
+                    <!-- Book Consultation Button -->
+                    <a href="contact.html"
+                        class="inline-flex items-center bg-brand-teal text-white px-8 py-3.5 rounded-full font-semibold hover:bg-[#45888c] transition-colors shadow-md text-sm sm:text-base">
+                        Book Consultation with Dr. Ajay
                         <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -261,27 +337,39 @@
             </div>
         </section>
     </main>
-
     <!-- Footer -->
     <footer class="bg-brand-navy text-white pt-16 pb-8">
-        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
-            <div class="col-span-1 md:col-span-2">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
+            <div class="sm:col-span-2 lg:col-span-4">
                 <div class="bg-white inline-block p-4 rounded-xl mb-6">
-                    <img src="Vibrant Smiles logo.png" alt="Vibrant Smiles Dental Clinic"
+                    <img src="Vibrant Smiles logo.jpg" alt="Vibrant Smiles Dental Clinic"
                         class="h-12 w-auto object-contain">
                 </div>
-                <p class="text-gray-300 max-w-md">Comprehensive dental care for children, adults, and senior citizens. Advanced technology for a healthier tomorrow.</p>
+                <p class="text-gray-300 max-w-sm">Comprehensive dental care for children, adults, and senior citizens. Advanced technology for a healthier tomorrow.</p>
             </div>
-            <div>
+            <div class="lg:col-span-2">
                 <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
-                <ul class="space-y-3 text-gray-300">
+                <ul class="space-y-3 text-gray-300 text-sm">
                     <li><a href="services.html" class="hover:text-brand-teal transition-colors">Treatments</a></li>
-                    <li><a href="about.html" class="hover:text-brand-teal transition-colors">Our Doctor</a></li>
+                    <li><a href="about.html" class="hover:text-brand-teal transition-colors">Our Doctors</a></li>
                     <li><a href="articles.html" class="hover:text-brand-teal transition-colors">Patient Guides</a></li>
                     <li><a href="contact.html" class="hover:text-brand-teal transition-colors">Book Appointment</a></li>
                 </ul>
             </div>
-            <div>
+            <div class="lg:col-span-3">
+                <h4 class="text-lg font-semibold mb-6">Services</h4>
+                <ul class="space-y-2.5 text-gray-300 text-sm">
+                    <li><a href="services.html#cosmetic" class="hover:text-brand-teal transition-colors">Cosmetic &amp; Aesthetics</a></li>
+                    <li><a href="services.html#restorative" class="hover:text-brand-teal transition-colors">Restorative &amp; Root Canal</a></li>
+                    <li><a href="services.html#orthodontics" class="hover:text-brand-teal transition-colors">Orthodontics</a></li>
+                    <li><a href="services.html#preventive" class="hover:text-brand-teal transition-colors">Preventive &amp; Digital X-Ray</a></li>
+                    <li><a href="services.html#pediatric" class="hover:text-brand-teal transition-colors">Pediatric Dental Care</a></li>
+                    <li><a href="services.html#implants" class="hover:text-brand-teal transition-colors">Dental Implants</a></li>
+                    <li><a href="services.html#aligners" class="hover:text-brand-teal transition-colors">Clear Aligners - Invisalign</a></li>
+                    <li><a href="services.html#laser" class="hover:text-brand-teal transition-colors">Advanced Laser Treatments</a></li>
+                </ul>
+            </div>
+            <div class="lg:col-span-3">
                 <h4 class="text-lg font-semibold mb-6">Clinic Info</h4>
                 <ul class="space-y-3 text-gray-300 text-sm">
                     <li class="flex items-start mb-2"><span class="mr-3">📍</span> 12, Anukriti Complex, BGS Layout, 2nd

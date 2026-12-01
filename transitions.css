@@ -58,7 +58,7 @@ img.loaded, img:not([loading="lazy"]) {
 
 .smooth-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 20px 30px -10px rgba(0, 135, 103, 0.12), 0 10px 15px -5px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 20px 30px -10px rgba(87, 161, 165, 0.16), 0 10px 15px -5px rgba(0, 0, 0, 0.04);
 }
 
 /* Accordion Smooth Height Transition */
