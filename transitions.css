@@ -99,8 +99,13 @@ img.loaded, img:not([loading="lazy"]) {
     position: absolute;
     top: 0;
     bottom: 0;
-    width: 64px;
+    width: 32px;
     z-index: 10;
+}
+@media (min-width: 640px) {
+    .carousel-mask {
+        width: 64px;
+    }
 }
 .carousel-mask-left {
     left: 0;
