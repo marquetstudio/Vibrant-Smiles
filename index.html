@@ -101,78 +101,81 @@
     <main class="min-h-screen">
 
         <!-- Hero Section -->
-        <section class="pt-10 pb-20 px-6">
-            <div class="max-w-7xl mx-auto relative">
-                <div
-                    class="bg-[#f8fbfb] rounded-[40px] overflow-hidden flex flex-col md:flex-row items-center relative z-10 shadow-sm border border-gray-100 min-h-[620px] lg:min-h-[680px] xl:min-h-[720px] reveal is-visible">
+        <section class="pt-8 sm:pt-12 pb-16 px-6 bg-brand-light">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-10 lg:gap-8 reveal is-visible">
                     <!-- Text Content -->
-                    <div class="md:w-7/12 lg:w-1/2 p-6 sm:p-8 md:p-8 lg:p-10 xl:p-14 z-20 relative">
-                        <h1
-                            class="text-2xl sm:text-3xl md:text-[28px] lg:text-[38px] xl:text-[46px] 2xl:text-[50px] font-extrabold text-brand-navy leading-snug sm:leading-tight mb-6 tracking-tight">
-                            <span class="block whitespace-nowrap">Specialised Dentistry with</span>
-                            <span class="block text-brand-teal whitespace-nowrap mt-2.5 sm:mt-3.5 lg:mt-4">Personalised Care</span>
+                    <div class="md:col-span-6 text-left z-20">
+                        <h1 class="text-4xl sm:text-5xl lg:text-[56px] xl:text-[62px] font-extrabold text-brand-navy leading-[1.08] tracking-tight mb-6">
+                            <span class="block">Specialised</span>
+                            <span class="block">Dentistry with</span>
+                            <span class="block text-brand-teal">Personalised Care</span>
                         </h1>
-                        <p class="text-gray-600 mb-10 max-w-md leading-relaxed text-lg">
+                        <p class="text-gray-600 mb-9 max-w-md leading-relaxed text-base sm:text-lg">
                             Comprehensive dental care for children, adults, and senior citizens. Advanced technology for
                             a healthier tomorrow.
                         </p>
                         <a href="contact.html"
-                            class="inline-flex items-center bg-brand-teal text-white px-8 py-4 rounded-full font-semibold hover:bg-[#45888c] transition-all duration-300 hover:shadow-lg text-lg shadow-md hover:-translate-y-0.5">
+                            class="inline-flex items-center bg-[#428B8E] hover:bg-[#367578] text-white px-8 py-4 rounded-full font-semibold transition-all duration-300 shadow-[0_10px_25px_rgba(66,139,142,0.3)] hover:shadow-[0_12px_28px_rgba(66,139,142,0.4)] hover:-translate-y-0.5 text-base sm:text-lg">
                             Book an Appointment
-                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
-                                </path>
+                            <svg class="w-5 h-5 ml-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                             </svg>
                         </a>
                     </div>
 
-                    <!-- Image with Fade Mask -->
-                    <div
-                        class="md:w-1/2 absolute right-0 top-0 bottom-0 z-10 hidden md:flex items-end justify-end overflow-hidden pt-8 pr-4 lg:pr-8">
-                        <!-- Gradient overlay to blend image seamlessly into the left background -->
-                        <div
-                            class="absolute inset-0 bg-gradient-to-r from-[#f8fbfb] via-[#f8fbfb]/30 to-transparent z-10 w-1/4 pointer-events-none">
+                    <!-- Hero Image with Arch Frame -->
+                    <div class="md:col-span-6 flex justify-center md:justify-end">
+                        <div class="relative w-[310px] sm:w-[370px] lg:w-[430px] h-[390px] sm:h-[450px] lg:h-[510px]">
+                            <!-- Outer Dashed Arch -->
+                            <div class="absolute inset-x-0 top-12 bottom-0 rounded-t-[220px] rounded-b-[24px] border border-dashed border-[#A6CECF] pointer-events-none"></div>
+                            <!-- Inner Solid Arch -->
+                            <div class="absolute inset-x-3 top-[60px] bottom-3 rounded-t-[210px] rounded-b-[18px] bg-[#D3E9EB] pointer-events-none"></div>
+                            <!-- Woman Cutout (head rises above arch, bottom aligned with inner arch) -->
+                            <div class="relative z-10 h-full w-full flex items-end justify-center overflow-hidden pb-3 rounded-b-[18px]">
+                                <img src="Hero image.png" alt="Dental Care" fetchpriority="high"
+                                    class="h-[98%] w-auto max-w-none object-contain object-bottom -translate-x-10 sm:-translate-x-12 lg:-translate-x-14">
+                            </div>
                         </div>
-                        <img src="Hero image.png" alt="Dental Care" fetchpriority="high" class="h-full max-h-[92%] w-auto object-contain object-bottom">
-                    </div>
-                    <!-- Mobile Image fallback -->
-                    <div
-                        class="w-full h-80 sm:h-96 md:hidden relative z-10 flex justify-center items-end overflow-hidden pt-6">
-                        <img src="Hero image.png" alt="Dental Care" class="h-full max-h-[92%] w-auto object-contain object-bottom">
                     </div>
                 </div>
 
                 <!-- USP Strip -->
-                <div class="relative z-20 max-w-5xl mx-auto -mt-12 px-6 reveal delay-150">
-                    <div
-                        class="bg-white rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.08)] p-6 flex flex-wrap justify-between items-center gap-4 border border-gray-100 smooth-card">
-                        <div class="flex items-center text-sm font-semibold text-brand-navy"><svg
-                                class="w-5 h-5 text-brand-teal mr-2" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                            </svg> Highest Sterilization</div>
-                        <div class="flex items-center text-sm font-semibold text-brand-navy"><svg
-                                class="w-5 h-5 text-brand-teal mr-2" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
-                                </path>
-                            </svg> Transparent Pricing</div>
-                        <div class="flex items-center text-sm font-semibold text-brand-navy"><svg
-                                class="w-5 h-5 text-brand-teal mr-2" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z">
-                                </path>
-                            </svg> Modern X-rays</div>
-                        <div class="flex items-center text-sm font-semibold text-brand-navy"><svg
-                                class="w-5 h-5 text-brand-teal mr-2" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
-                                </path>
-                            </svg> Patient Comfort</div>
+                <div class="relative z-20 mt-10 lg:mt-12 reveal delay-150">
+                    <div class="bg-white rounded-2xl shadow-[0_8px_30px_rgba(11,28,56,0.05)] border border-gray-100 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-gray-100 smooth-card">
+                        <div class="flex items-center gap-4 px-6 py-5">
+                            <div class="w-11 h-11 rounded-xl bg-[#EAF4F4] text-[#428B8E] flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm sm:text-[15px] font-semibold text-brand-navy leading-snug">Highest<br class="hidden lg:inline"> Sterilization</span>
+                        </div>
+                        <div class="flex items-center gap-4 px-6 py-5">
+                            <div class="w-11 h-11 rounded-xl bg-[#EAF4F4] text-[#428B8E] flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm sm:text-[15px] font-semibold text-brand-navy leading-snug">Transparent<br class="hidden lg:inline"> Pricing</span>
+                        </div>
+                        <div class="flex items-center gap-4 px-6 py-5">
+                            <div class="w-11 h-11 rounded-xl bg-[#EAF4F4] text-[#428B8E] flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+                                </svg>
+                            </div>
+                            <span class="text-sm sm:text-[15px] font-semibold text-brand-navy leading-snug">Modern X-rays</span>
+                        </div>
+                        <div class="flex items-center gap-4 px-6 py-5">
+                            <div class="w-11 h-11 rounded-xl bg-[#EAF4F4] text-[#428B8E] flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" />
+                                </svg>
+                            </div>
+                            <span class="text-sm sm:text-[15px] font-semibold text-brand-navy leading-snug">Patient Comfort</span>
+                        </div>
                     </div>
                 </div>
             </div>
