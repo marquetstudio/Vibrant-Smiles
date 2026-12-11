@@ -66,4 +66,38 @@ document.addEventListener('DOMContentLoaded', () => {
         // Fallback for older browsers
         document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
     }
+
+    // Testimonials manual carousel controls
+    const testimonialsTrack = document.getElementById('testimonials-track');
+    const prevBtn = document.getElementById('testimonials-prev');
+    const nextBtn = document.getElementById('testimonials-next');
+
+    if (testimonialsTrack && prevBtn && nextBtn) {
+        const getScrollStep = () => {
+            const firstCard = testimonialsTrack.firstElementChild;
+            if (!firstCard) return 360;
+            const style = window.getComputedStyle(firstCard);
+            const marginLeft = parseFloat(style.marginLeft) || 0;
+            const marginRight = parseFloat(style.marginRight) || 0;
+            return firstCard.offsetWidth + marginLeft + marginRight;
+        };
+
+        const updateButtons = () => {
+            const maxScrollLeft = testimonialsTrack.scrollWidth - testimonialsTrack.clientWidth;
+            prevBtn.disabled = testimonialsTrack.scrollLeft <= 2;
+            nextBtn.disabled = testimonialsTrack.scrollLeft >= maxScrollLeft - 2;
+        };
+
+        prevBtn.addEventListener('click', () => {
+            testimonialsTrack.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
+        });
+
+        nextBtn.addEventListener('click', () => {
+            testimonialsTrack.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
+        });
+
+        testimonialsTrack.addEventListener('scroll', updateButtons, { passive: true });
+        window.addEventListener('resize', updateButtons);
+        updateButtons();
+    }
 });

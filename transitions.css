@@ -74,44 +74,39 @@ img.loaded, img:not([loading="lazy"]) {
     opacity: 1;
 }
 
-/* Testimonial Marquee Auto-Scroll */
-@keyframes marquee {
-    0% { transform: translateX(0%); }
-    100% { transform: translateX(-50%); }
-}
-
-.marquee-container {
-    overflow: hidden;
+/* Testimonials Manual Carousel */
+.testimonials-carousel {
     position: relative;
     width: 100%;
 }
 
-.marquee-track {
+.testimonials-track {
     display: flex;
-    width: max-content;
-    animation: marquee 40s linear infinite;
-    will-change: transform;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-snap-type: x proximity;
 }
 
-.marquee-container:hover .marquee-track,
-.marquee-track:hover {
-    animation-play-state: paused !important;
+.testimonials-track::-webkit-scrollbar {
+    display: none;
 }
 
-/* Subtle gradient edge masks for marquee */
-.marquee-mask {
+/* Subtle gradient edge masks for carousel */
+.carousel-mask {
     pointer-events: none;
     position: absolute;
     top: 0;
     bottom: 0;
-    width: 80px;
+    width: 64px;
     z-index: 10;
 }
-.marquee-mask-left {
+.carousel-mask-left {
     left: 0;
     background: linear-gradient(to right, #F8FAFC, transparent);
 }
-.marquee-mask-right {
+.carousel-mask-right {
     right: 0;
     background: linear-gradient(to left, #F8FAFC, transparent);
 }
